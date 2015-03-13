@@ -34,3 +34,21 @@ Profile: 0.174 s
     0.012 %:cleanup
     2.610 %:icp
 ```
+
+GTX690
+```
+Creating thread on CUDA device 0 to process 11693 transforms (50%)
+Creating thread on CUDA device 1 to process 11693 transforms (50%)
+Profile: 0.209 s
+   14.823 %:initialization
+    0.003 %:set leaves
+    0.035 %:random leaf sampling
+    8.601 %:oriented pair sampling
+   12.967 %:generate hypotheses
+   46.226 %:accept hypotheses
+   13.073 %:convert to shapes
+    2.228 %:filter weak
+    0.092 %:save shapes
+    0.010 %:cleanup
+    1.923 %:icp
+```
